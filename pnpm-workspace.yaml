@@ -1,0 +1,4 @@
+packages:
+  - "Rescuer-web"
+  - "Rescuer-mobile"
+  - "packages/*"
