@@ -6,6 +6,9 @@ import { Header } from '@/components/layout/Header';
 
 const inter = Inter({ subsets: ['latin'] });
 
+// Force dynamic rendering to avoid SSR issues with client components
+export const dynamic = 'force-dynamic';
+
 export const metadata: Metadata = {
   title: 'Rescuer - Retrouvez les animaux perdus',
   description:
